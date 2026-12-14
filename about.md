@@ -1,6 +1,6 @@
 ---
 layout: page
-title: About
+title: About Me
 permalink: /about/
 ---
 
@@ -15,14 +15,14 @@ Here's a quick rundown on my achievements:
 
 - **2023:** I participated in SOF NCO (present day SOF ICSO) and secured second rank in my school.
 
-- **2024 (early):** I participated in iCode Global Hacathon, securing a silver medal across 72 countries
+- **2024 (early):** I participated in iCode Global Hackathon, securing a silver medal across 72 countries
 
 - **2024 (late):** I participated in SOF ICSO and secured second rank in my zone.
 
 - **2024 (late):** I started my website.
 
-- **2025:** I secured a bronze medal in iCode Global Hacathon 2025 across 72 countries.
+- **2025:** I secured a bronze medal in iCode Global Hackathon 2025 across 72 countries.
 
 - **2026:** I started my blog, where I post about my experiments.
 
-More achevements are underway!
+More achievements are underway!
